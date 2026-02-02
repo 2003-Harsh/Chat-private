@@ -1,0 +1,14 @@
+{
+  "name": "secret-chat-server",
+  "version": "1.0.0",
+  "description": "WebSocket signaling server for WebRTC connection setup",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
+
